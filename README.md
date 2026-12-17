@@ -32,6 +32,9 @@ npx wrangler pages deploy . --project-name born-wicked-domino-tables
 The contact form opens the visitor's email app addressed to Bornwicked2@gmail.com.
 It does not post to a server.
 
+Page and asset links are relative, so the same folder also deploys under a GitHub Pages
+subpath. Every page sends `noindex, nofollow`.
+
 ## Local preview
 
 ```bash
